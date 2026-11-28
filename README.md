@@ -31,7 +31,7 @@ product-research-tool/
 ## Installation
 Requires Python 3.9+.
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Sifatuzzahan/E-commerce-Product-Scraper-and-SQL-Database.git
 cd <your-repo>/product-research-tool
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
@@ -98,7 +98,18 @@ All queries use `?` placeholders (parameterised) to prevent SQL injection.
 - Database errors → transaction rollback
 
 ## Screenshots
-See the `screenshots/` folder (scraper run, CLI queries, Flask page).
+![Scraper run](screenshots/01_scraper_run.png)
+![All products](screenshots/02_list_all.png)
+![Filter by price](screenshots/03_search_by_price.png)
+![Cheapest and most expensive](screenshots/04_cheapest_expensive.png)
+![Average price](screenshots/05_average_price.png)
+![Insert, update, delete](screenshots/06_insert_update_delete.png)
+![Duplicate handling](screenshots/07_duplicate_handling.png)
+![CSV export](screenshots/08_csv_export.png)
+![Flask page](screenshots/09_flask_page.png)
+![Flask page (terminal)](screenshots/09_flask_page_cmd.png)
+![Flask filter](screenshots/10_flask_filter.png)
+![Product link](screenshots/11_read_book_with_link.png)
 
 ## Ethics
 Only a site that permits automated access is scraped, at a low request rate.
